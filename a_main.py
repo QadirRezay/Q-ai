@@ -18,8 +18,8 @@ from pydantic import BaseModel, Field, field_validator
 from fpdf import FPDF
 
 # توابع فعلی شما — بعداً می‌توانیم جایگزین کنیم بدون دست زدن به endpointها
-from app.ai_engine import generate_code_response
-from app.database import get_chat_history, clear_history
+from ai_engine import generate_code_response
+from database import get_chat_history, clear_history
 
 
 # ============================================================

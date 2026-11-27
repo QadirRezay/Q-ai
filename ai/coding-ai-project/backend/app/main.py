@@ -6,8 +6,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from fpdf import FPDF
 
-from app.ai_engine import generate_code_response
-from app.database import get_chat_history, clear_history
+from ai_engine import generate_code_response
+from database import get_chat_history, clear_history
 
 app = FastAPI(title="Coding AI Server with Memory & Export")
 
